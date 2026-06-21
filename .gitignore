@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+build/
+dist/
+.eggs/
+
+# Sanal ortamlar / virtualenvs
+.venv*
+venv/
+env/
+
+# Test & kapsama / test & coverage
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+.tox/
+
+# Çalışma zamanı beceri dizinleri / runtime skill dirs
+beceriler/
+*.beceri.py
+.beceri-ustasi/
+
+# Editör / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp

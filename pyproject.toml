@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "beceri-ustasi"
+version = "0.1.0"
+description = "Beceri Ustası — kendi becerilerini yazan, test eden ve kuran Türkçe yapay zeka ajanı / a self-extending Turkish AI agent."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "eruo005-dev" }]
+keywords = ["yapay-zeka", "ajan", "agent", "llm", "self-extending", "skills", "turkish", "sandbox"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Natural Language :: Turkish",
+]
+dependencies = ["httpx>=0.24"]
+
+[project.urls]
+Homepage = "https://github.com/eruo005-dev/beceri-ustasi"
+Repository = "https://github.com/eruo005-dev/beceri-ustasi"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+beceri-ustasi = "beceri_ustasi.cli:ana"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
